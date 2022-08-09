@@ -1,0 +1,1 @@
+Welcome to the 42-ft_transcendence wiki!
