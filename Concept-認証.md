@@ -20,7 +20,7 @@
   - この状態になったら、WSの確立を試みる。
 - `NotAuthenticated`
   - 認証されていないことが確定した状態。
-  - なんらかの操作によりクレデンシャルが得られた場合は`Validating`または`Authenticated`に移行することがある。
+  - **なんらかの操作**によりクレデンシャルが得られた場合は`Validating`または`Authenticated`に移行することがある。
 - `NeutralAuthorizationCode`
   - **特定の条件を満たす場合の**初期状態。
   - 特定の条件とは「URLパラメータに認可コード`code=***`があること」。
