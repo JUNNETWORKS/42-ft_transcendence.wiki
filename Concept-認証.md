@@ -16,8 +16,9 @@
   - ローカルのクレデンシャルを検証用エンドポイント(`GET /auth/session`)に投げて`await`.
   - 検証に成功した場合は`Authenticated`, そうでないなら`NotAuthenticated`に遷移する。
 - `Authenticated`
-  - 「認証されている状態」。
+  - **「認証されている状態」。**
   - この状態になったら、WSの確立を試みる。
+  - (TODO)失敗したら？
 - `NotAuthenticated`
   - 認証されていないことが確定した状態。
   - **なんらかの操作**によりクレデンシャルが得られた場合は`Validating`または`Authenticated`に移行することがある。
