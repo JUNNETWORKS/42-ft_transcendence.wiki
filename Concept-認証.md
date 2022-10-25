@@ -6,7 +6,7 @@
 
 ## 認証状態と状態遷移
 
-フロントエンドは、認証に関して次の6つの状態を取りうる:
+フロントエンドは、認証に関して次の4つの状態を取りうる:
 
 - `Neutral`
   - *特定の条件を満たさない場合の*初期状態。
@@ -22,13 +22,6 @@
 - `NotAuthenticated`
   - 認証されていないことが確定した状態。
   - **なんらかの操作**によりクレデンシャルが得られた場合は`Validating`または`Authenticated`に移行することがある。
-- `NeutralAuthorizationCode`
-  - **特定の条件を満たす場合の**初期状態。
-  - 特定の条件とは「URLパラメータに認可コード`code=***`があること」。
-  - すぐに`ValidatingAuthorizationCode`に遷移する。
-- `ValidatingAuthorizationCode`
-  - 認可コードの検証用エンドポイント`GET /auth/callback_ft`を呼び出して`await`.
-  - 検証に成功した場合は`Authenticated`, そうでないなら`NotAuthenticated`に遷移する。
 
 状態遷移は常在コンポーネント`<AuthChecker />`で行われる。
 
