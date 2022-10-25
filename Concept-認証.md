@@ -13,7 +13,7 @@
   - ローカルにクレデンシャルがあるなら`Validating`へ, そうでないなら`NotAuthenticated`に遷移する。
 - `Validating`
   - クレデンシャルを検証している状態。
-  - ローカルのクレデンシャルを、検証用エンドポイント(`GET /auth/session`)に投げる。
+  - ローカルのクレデンシャルを検証用エンドポイント(`GET /auth/session`)に投げて`await`.
   - 検証に成功した場合は`Authenticated`, そうでないなら`NotAuthenticated`に遷移する。
 - `Authenticated`
   - 「認証されている状態」。
@@ -26,7 +26,7 @@
   - 特定の条件とは「URLパラメータに認可コード`code=***`があること」。
   - すぐに`ValidatingAuthorizationCode`に遷移する。
 - `ValidatingAuthorizationCode`
-  - 認可コードの検証用エンドポイント`GET /auth/callback_ft`を呼び出す。
+  - 認可コードの検証用エンドポイント`GET /auth/callback_ft`を呼び出して`await`.
   - 検証に成功した場合は`Authenticated`, そうでないなら`NotAuthenticated`に遷移する。
 
 
