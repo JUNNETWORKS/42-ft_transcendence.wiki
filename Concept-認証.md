@@ -29,8 +29,7 @@
 
 <img src="https://user-images.githubusercontent.com/10496148/197791637-0c54d898-1dfa-4cdd-84f6-6e0e5c14d778.png" width=600>
 
-(点線の状態は一瞬で終わるやつ)\
-(今の実装では`ValidatingAuthorizationCode`が成功すると直接`Authenticated`に飛ぶ)
+(点線の状態は一瞬で終わるやつ)
 
 ## 認証操作
 
